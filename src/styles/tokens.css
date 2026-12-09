@@ -1,0 +1,91 @@
+/* Asgard · design tokens
+   Paleta: carvão, grafite quente, pedra, metal, marfim e bronze envelhecido.
+   Sem preto ou branco puros nas superfícies. */
+
+:root {
+  --f-display: 'IM Fell English', 'Iowan Old Style', Georgia, serif;
+  --f-sans: 'Archivo Variable', 'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --ease-reveal: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-ui: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  --pad-x: clamp(1.1rem, 4vw, 3.5rem);
+  --max: 1440px;
+  --header-h: 72px;
+  --radius: 2px;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: clamp(1.1rem, 1rem + 0.4vw, 1.3rem);
+  --fs-h3: clamp(1.5rem, 1.2rem + 1.2vw, 2.2rem);
+  --fs-h2: clamp(2.3rem, 1.5rem + 3.4vw, 4.6rem);
+  --fs-mega: clamp(4.5rem, 1rem + 17vw, 18rem);
+
+  /* constantes de marca, independentes do tema */
+  --charcoal: #151311;
+  --graphite: #292521;
+  --stone: #746c60;
+  --metal: #b6b0a5;
+  --ivory: #e8e2d8;
+  --bronze: #a38458;
+}
+
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #151311;
+  --bg-2: #1b1916;
+  --surface: #211e1b;
+  --surface-2: #292521;
+  --line: rgba(232, 226, 216, 0.13);
+  --line-strong: rgba(232, 226, 216, 0.3);
+  --ink: #e8e2d8;
+  --ink-2: #c4bdb1;
+  --muted: #9a9286;
+  --accent: #b8976a;
+  --accent-ink: #151311;
+  --btn-bg: #e8e2d8;
+  --btn-ink: #151311;
+  --focus: #d9b98a;
+  --danger: #e39a83;
+  --ok: #a9c08f;
+  --scrim: rgba(13, 12, 10, 0.72);
+  --shadow: 0 30px 60px -30px rgba(8, 7, 6, 0.85);
+  --grain-opacity: 0.06;
+  --deco-ink: #cdbfa6;
+  --scroll-track: #1b1916;
+  --scroll-thumb: #7d6646;
+  --scroll-thumb-hover: #b8976a;
+  --deco-strong: 0.82;
+  --deco-soft: 0.07;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #e8e2d8;
+  --bg-2: #dfd8cc;
+  --surface: #f0ebe2;
+  --surface-2: #d6cfc2;
+  --line: rgba(21, 19, 17, 0.14);
+  --line-strong: rgba(21, 19, 17, 0.32);
+  --ink: #151311;
+  --ink-2: #34302b;
+  --muted: #5f584e;
+  --accent: #7a5e38;
+  --accent-ink: #f0ebe2;
+  --btn-bg: #151311;
+  --btn-ink: #e8e2d8;
+  --focus: #6d5230;
+  --danger: #a3402a;
+  --ok: #4f6b37;
+  --scrim: rgba(21, 19, 17, 0.6);
+  --shadow: 0 30px 60px -34px rgba(41, 37, 33, 0.45);
+  --grain-opacity: 0.05;
+  --deco-ink: #2a241d;
+  --scroll-track: #dfd8cc;
+  --scroll-thumb: #9a7b4f;
+  --scroll-thumb-hover: #6d5230;
+  --deco-strong: 0.86;
+  --deco-soft: 0.08;
+}

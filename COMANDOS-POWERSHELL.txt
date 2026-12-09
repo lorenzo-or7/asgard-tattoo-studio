@@ -1,0 +1,12 @@
+1) Crie um repositório PUBLICO vazio no GitHub chamado asgard-tattoo-studio (SEM README inicial).
+2) Extraia o ZIP, abra o terminal nessa pasta e execute:
+
+git init
+git branch -M main
+git add .
+git commit -m "Initial commit: Asgard Tattoo Studio showcase"
+git remote add origin https://github.com/lorenzo-or7/asgard-tattoo-studio.git
+git push -u origin main
+
+3) GitHub: Settings > Pages > Build and deployment > Source: GitHub Actions.
+4) Acesse https://lorenzo-or7.github.io/asgard-tattoo-studio/ depois do deploy.

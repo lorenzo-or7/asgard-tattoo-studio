@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Asgard Tattoo Studio · Tatuagem autoral em Curitiba</title>
+    <meta
+      name="description"
+      content="Estúdio de tatuagem autoral no Centro de Curitiba, especializado em cultura medieval e nórdica, com diferentes estilos e atendimento personalizado. Planeje sua tatuagem pelo WhatsApp."
+    />
+    <meta name="theme-color" content="#151311" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/png" href="./icons/favicon-64.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="Asgard Tattoo Studio · Tatuagem autoral em Curitiba" />
+    <meta property="og:description" content="Histórias que ficam na pele. Tatuagem autoral com alma medieval no Centro de Curitiba." />
+    <meta property="og:image" content="./icons/og-image.jpg" />
+    <link rel="preload" as="image" href="./assets/artistas/christiano/portfolio/costas-nordico-celta.webp" imagesrcset="./thumbs/artistas/christiano/portfolio/costas-nordico-celta.webp 720w, ./assets/artistas/christiano/portfolio/costas-nordico-celta.webp 1254w" imagesizes="(max-width: 899px) 100vw, 52vw" fetchpriority="high" />
+    <script>
+      // Aplica o tema salvo antes da primeira pintura (sem flash de tema).
+      (function () {
+        try {
+          var t = localStorage.getItem('asgard-theme');
+          if (t !== 'light' && t !== 'dark') t = 'dark';
+          document.documentElement.setAttribute('data-theme', t);
+          document.querySelector('meta[name=theme-color]').setAttribute('content', t === 'light' ? '#E8E2D8' : '#151311');
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "TattooParlor",
+        "name": "Asgard Tattoo Studio",
+        "image": "./icons/og-image.jpg",
+        "telephone": "+55 41 99717-0235",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "R. Comendador Araújo, 110 - Loja 03",
+          "addressLocality": "Curitiba",
+          "addressRegion": "PR",
+          "postalCode": "80420-000",
+          "addressCountry": "BR"
+        },
+        "openingHoursSpecification": [
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "11:00", "closes": "20:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "11:00", "closes": "15:00" }
+        ],
+        "sameAs": [
+          "https://www.instagram.com/asgardtattoo/",
+          "https://www.tiktok.com/@asgardtattoocwb",
+          "https://www.facebook.com/asgardtattoocwb"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
